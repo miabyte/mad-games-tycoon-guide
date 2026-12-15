@@ -1,0 +1,6 @@
+{
+  "name": "Mad Games Tycoon Guide",
+  "description": "Fast, mobile-friendly single-page reference guide for Mad Games Tycoon optimal sliders, priorities, supporting genres, and perfect topics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
